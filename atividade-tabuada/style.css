@@ -1,0 +1,4 @@
+body { background: #eef1f5; font-family: Arial, sans-serif; }
+.card { border: 0; border-radius: 10px; }
+#resultado p { margin: 0; padding: 8px 12px; border-bottom: 1px solid #e5e5e5; }
+#resultado p:last-child { border-bottom: 0; }
